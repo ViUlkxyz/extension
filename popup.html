@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self';" />
+  <title>Viulk Player Companion</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="logo"><img src="images/favicon.svg" alt="Viulk" /></div>
+      <div class="title">Viulk Companion</div>
+    </div>
+    
+    <div class="status-card">
+      <div id="dot" class="dot red"></div>
+      <div class="text-group">
+        <div id="status-title" class="status-title red-text">Waiting...</div>
+        <div id="status-desc" class="status-desc">Please reload the site.</div>
+      </div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
